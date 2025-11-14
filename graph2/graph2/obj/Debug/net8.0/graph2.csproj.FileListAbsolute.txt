@@ -1,0 +1,14 @@
+C:\Users\Марс\source\repos\graph2\graph2\bin\Debug\net8.0\graph2.exe
+C:\Users\Марс\source\repos\graph2\graph2\bin\Debug\net8.0\graph2.deps.json
+C:\Users\Марс\source\repos\graph2\graph2\bin\Debug\net8.0\graph2.runtimeconfig.json
+C:\Users\Марс\source\repos\graph2\graph2\bin\Debug\net8.0\graph2.dll
+C:\Users\Марс\source\repos\graph2\graph2\bin\Debug\net8.0\graph2.pdb
+C:\Users\Марс\source\repos\graph2\graph2\obj\Debug\net8.0\graph2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\graph2\graph2\obj\Debug\net8.0\graph2.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\graph2\graph2\obj\Debug\net8.0\graph2.AssemblyInfo.cs
+C:\Users\Марс\source\repos\graph2\graph2\obj\Debug\net8.0\graph2.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\graph2\graph2\obj\Debug\net8.0\graph2.dll
+C:\Users\Марс\source\repos\graph2\graph2\obj\Debug\net8.0\refint\graph2.dll
+C:\Users\Марс\source\repos\graph2\graph2\obj\Debug\net8.0\graph2.pdb
+C:\Users\Марс\source\repos\graph2\graph2\obj\Debug\net8.0\graph2.genruntimeconfig.cache
+C:\Users\Марс\source\repos\graph2\graph2\obj\Debug\net8.0\ref\graph2.dll

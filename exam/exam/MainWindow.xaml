@@ -1,0 +1,19 @@
+﻿<Window x:Class="ProductionSystem.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Production System" Height="450" Width="800">
+    <Grid>
+        <TabControl>
+            <TabItem Header="Workers">
+                <DataGrid ItemsSource="{Binding Workers}" AutoGenerateColumns="True" />
+            </TabItem>
+            <TabItem Header="Machines">
+                <DataGrid ItemsSource="{Binding Machines}" AutoGenerateColumns="True" />
+            </TabItem>
+            <TabItem Header="Production Records">
+                <DataGrid ItemsSource="{Binding ProductionRecords}" AutoGenerateColumns="True" />
+            </TabItem>
+        </TabControl>
+        <Button Content="Export Report" Command="{Binding ExportReportCommand}" />
+    </Grid>
+</Window>

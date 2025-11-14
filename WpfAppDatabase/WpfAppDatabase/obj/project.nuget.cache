@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "9NywoZV7jhs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Марс\\source\\repos\\WpfAppDatabase\\WpfAppDatabase\\WpfAppDatabase.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Марс\\.nuget\\packages\\dapper\\2.1.35\\dapper.2.1.35.nupkg.sha512",
+    "C:\\Users\\Марс\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\Марс\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\Марс\\.nuget\\packages\\npgsql\\9.0.2\\npgsql.9.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

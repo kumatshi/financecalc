@@ -1,0 +1,14 @@
+C:\Users\Марс\source\repos\BadCalculator\BadCalculator\bin\Debug\net8.0\BadCalculator.exe
+C:\Users\Марс\source\repos\BadCalculator\BadCalculator\bin\Debug\net8.0\BadCalculator.deps.json
+C:\Users\Марс\source\repos\BadCalculator\BadCalculator\bin\Debug\net8.0\BadCalculator.runtimeconfig.json
+C:\Users\Марс\source\repos\BadCalculator\BadCalculator\bin\Debug\net8.0\BadCalculator.dll
+C:\Users\Марс\source\repos\BadCalculator\BadCalculator\bin\Debug\net8.0\BadCalculator.pdb
+C:\Users\Марс\source\repos\BadCalculator\BadCalculator\obj\Debug\net8.0\BadCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\BadCalculator\BadCalculator\obj\Debug\net8.0\BadCalculator.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\BadCalculator\BadCalculator\obj\Debug\net8.0\BadCalculator.AssemblyInfo.cs
+C:\Users\Марс\source\repos\BadCalculator\BadCalculator\obj\Debug\net8.0\BadCalculator.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\BadCalculator\BadCalculator\obj\Debug\net8.0\BadCalculator.dll
+C:\Users\Марс\source\repos\BadCalculator\BadCalculator\obj\Debug\net8.0\refint\BadCalculator.dll
+C:\Users\Марс\source\repos\BadCalculator\BadCalculator\obj\Debug\net8.0\BadCalculator.pdb
+C:\Users\Марс\source\repos\BadCalculator\BadCalculator\obj\Debug\net8.0\BadCalculator.genruntimeconfig.cache
+C:\Users\Марс\source\repos\BadCalculator\BadCalculator\obj\Debug\net8.0\ref\BadCalculator.dll

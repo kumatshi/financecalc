@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\DataExportApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{41384AC7-980F-4203-A910-36A638567608}|DataExportApp\\DataExportApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\dataexportapp\\dataexportapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41384AC7-980F-4203-A910-36A638567608}|DataExportApp\\DataExportApp.csproj|solutionrelative:dataexportapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41384AC7-980F-4203-A910-36A638567608}|DataExportApp\\DataExportApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\dataexportapp\\dataexportapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{41384AC7-980F-4203-A910-36A638567608}|DataExportApp\\DataExportApp.csproj|solutionrelative:dataexportapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41384AC7-980F-4203-A910-36A638567608}|DataExportApp\\DataExportApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\dataexportapp\\dataexportapp\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41384AC7-980F-4203-A910-36A638567608}|DataExportApp\\DataExportApp.csproj|solutionrelative:dataexportapp\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\DataExportApp\\DataExportApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DataExportApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\DataExportApp\\DataExportApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "DataExportApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-02T18:43:15.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\DataExportApp\\DataExportApp\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DataExportApp\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\DataExportApp\\DataExportApp\\DatabaseHelper.cs",
+              "RelativeToolTip": "DataExportApp\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T12:04:41.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\DataExportApp\\DataExportApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "DataExportApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\DataExportApp\\DataExportApp\\MainWindow.xaml",
+              "RelativeToolTip": "DataExportApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-02T18:43:20.827Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

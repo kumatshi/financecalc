@@ -1,0 +1,14 @@
+C:\Users\Марс\source\repos\pz_03.03\NotificationApp\bin\Debug\net8.0\NotificationApp.exe
+C:\Users\Марс\source\repos\pz_03.03\NotificationApp\bin\Debug\net8.0\NotificationApp.deps.json
+C:\Users\Марс\source\repos\pz_03.03\NotificationApp\bin\Debug\net8.0\NotificationApp.runtimeconfig.json
+C:\Users\Марс\source\repos\pz_03.03\NotificationApp\bin\Debug\net8.0\NotificationApp.dll
+C:\Users\Марс\source\repos\pz_03.03\NotificationApp\bin\Debug\net8.0\NotificationApp.pdb
+C:\Users\Марс\source\repos\pz_03.03\NotificationApp\obj\Debug\net8.0\NotificationApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\pz_03.03\NotificationApp\obj\Debug\net8.0\NotificationApp.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\pz_03.03\NotificationApp\obj\Debug\net8.0\NotificationApp.AssemblyInfo.cs
+C:\Users\Марс\source\repos\pz_03.03\NotificationApp\obj\Debug\net8.0\NotificationApp.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\pz_03.03\NotificationApp\obj\Debug\net8.0\NotificationApp.dll
+C:\Users\Марс\source\repos\pz_03.03\NotificationApp\obj\Debug\net8.0\refint\NotificationApp.dll
+C:\Users\Марс\source\repos\pz_03.03\NotificationApp\obj\Debug\net8.0\NotificationApp.pdb
+C:\Users\Марс\source\repos\pz_03.03\NotificationApp\obj\Debug\net8.0\NotificationApp.genruntimeconfig.cache
+C:\Users\Марс\source\repos\pz_03.03\NotificationApp\obj\Debug\net8.0\ref\NotificationApp.dll

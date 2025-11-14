@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|solutionrelative:afina\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|solutionrelative:afina\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\edituserwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|solutionrelative:afina\\edituserwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\edituserwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|solutionrelative:afina\\edituserwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|solutionrelative:afina\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|solutionrelative:afina\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|solutionrelative:afina\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|solutionrelative:afina\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0B0417B2-3B9B-41CA-95E6-7554502E3EF5}|afina\\afina.csproj|solutionrelative:afina\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "afina\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\MainWindow.xaml",
+              "RelativeToolTip": "afina\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-23T16:37:27.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "afina\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\DatabaseHelper.cs",
+              "RelativeToolTip": "afina\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T16:42:39.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "afina\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\LoginWindow.xaml",
+              "RelativeToolTip": "afina\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-23T16:49:18.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EditUserWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\EditUserWindow.xaml.cs",
+              "RelativeDocumentMoniker": "afina\\EditUserWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\EditUserWindow.xaml.cs",
+              "RelativeToolTip": "afina\\EditUserWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T16:47:15.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditUserWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\EditUserWindow.xaml",
+              "RelativeDocumentMoniker": "afina\\EditUserWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\EditUserWindow.xaml",
+              "RelativeToolTip": "afina\\EditUserWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-23T16:47:02.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "afina\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\MainWindow.xaml.cs",
+              "RelativeToolTip": "afina\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T16:37:22.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "afina\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "afina\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T16:49:24.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\App.xaml",
+              "RelativeDocumentMoniker": "afina\\App.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\App.xaml",
+              "RelativeToolTip": "afina\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-23T16:45:51.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\Users.cs",
+              "RelativeDocumentMoniker": "afina\\Users.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\afina\\afina\\Users.cs",
+              "RelativeToolTip": "afina\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-23T16:37:56.395Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8BBCAA0B-87DA-416E-88B7-E61C72265970}|CaptchaApp\\CaptchaApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\wpfapp2\\captchaapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8BBCAA0B-87DA-416E-88B7-E61C72265970}|CaptchaApp\\CaptchaApp.csproj|solutionrelative:captchaapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BBCAA0B-87DA-416E-88B7-E61C72265970}|CaptchaApp\\CaptchaApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\wpfapp2\\captchaapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BBCAA0B-87DA-416E-88B7-E61C72265970}|CaptchaApp\\CaptchaApp.csproj|solutionrelative:captchaapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087DB607-C4A8-457A-A3F8-8462EC693B73}|WpfApp2\\WpfApp2.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\wpfapp2\\wpfapp2\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{087DB607-C4A8-457A-A3F8-8462EC693B73}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087DB607-C4A8-457A-A3F8-8462EC693B73}|WpfApp2\\WpfApp2.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\wpfapp2\\wpfapp2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{087DB607-C4A8-457A-A3F8-8462EC693B73}|WpfApp2\\WpfApp2.csproj|solutionrelative:wpfapp2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfApp2\\CaptchaApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "CaptchaApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfApp2\\CaptchaApp\\MainWindow.xaml",
+              "RelativeToolTip": "CaptchaApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-31T18:34:26.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfApp2\\CaptchaApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CaptchaApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfApp2\\CaptchaApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "CaptchaApp\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T18:34:26.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfApp2\\WpfApp2\\DataAccess.cs",
+              "RelativeDocumentMoniker": "WpfApp2\\DataAccess.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfApp2\\WpfApp2\\DataAccess.cs",
+              "RelativeToolTip": "WpfApp2\\DataAccess.cs",
+              "ViewState": "AQIAAEcAAAAAAAAAAAD4vzEAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-31T18:28:51.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfApp2\\WpfApp2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp2\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfApp2\\WpfApp2\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp2\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-10-31T18:28:12.58Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

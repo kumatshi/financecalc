@@ -1,0 +1,14 @@
+C:\Users\Марс\source\repos\TicTacToeConsoleAI\TicTacToeConsoleAI\bin\Debug\net8.0\TicTacToeConsoleAI.exe
+C:\Users\Марс\source\repos\TicTacToeConsoleAI\TicTacToeConsoleAI\bin\Debug\net8.0\TicTacToeConsoleAI.deps.json
+C:\Users\Марс\source\repos\TicTacToeConsoleAI\TicTacToeConsoleAI\bin\Debug\net8.0\TicTacToeConsoleAI.runtimeconfig.json
+C:\Users\Марс\source\repos\TicTacToeConsoleAI\TicTacToeConsoleAI\bin\Debug\net8.0\TicTacToeConsoleAI.dll
+C:\Users\Марс\source\repos\TicTacToeConsoleAI\TicTacToeConsoleAI\bin\Debug\net8.0\TicTacToeConsoleAI.pdb
+C:\Users\Марс\source\repos\TicTacToeConsoleAI\TicTacToeConsoleAI\obj\Debug\net8.0\TicTacToeConsoleAI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\TicTacToeConsoleAI\TicTacToeConsoleAI\obj\Debug\net8.0\TicTacToeConsoleAI.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\TicTacToeConsoleAI\TicTacToeConsoleAI\obj\Debug\net8.0\TicTacToeConsoleAI.AssemblyInfo.cs
+C:\Users\Марс\source\repos\TicTacToeConsoleAI\TicTacToeConsoleAI\obj\Debug\net8.0\TicTacToeConsoleAI.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\TicTacToeConsoleAI\TicTacToeConsoleAI\obj\Debug\net8.0\TicTacToeConsoleAI.dll
+C:\Users\Марс\source\repos\TicTacToeConsoleAI\TicTacToeConsoleAI\obj\Debug\net8.0\refint\TicTacToeConsoleAI.dll
+C:\Users\Марс\source\repos\TicTacToeConsoleAI\TicTacToeConsoleAI\obj\Debug\net8.0\TicTacToeConsoleAI.pdb
+C:\Users\Марс\source\repos\TicTacToeConsoleAI\TicTacToeConsoleAI\obj\Debug\net8.0\TicTacToeConsoleAI.genruntimeconfig.cache
+C:\Users\Марс\source\repos\TicTacToeConsoleAI\TicTacToeConsoleAI\obj\Debug\net8.0\ref\TicTacToeConsoleAI.dll

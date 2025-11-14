@@ -1,0 +1,15 @@
+﻿<Window x:Class="ucheb.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="LINQ Demo" Height="450" Width="800">
+    <Grid>
+        <TabControl>
+            <TabItem Header="Продукты">
+                <DataGrid x:Name="ProductsGrid" AutoGenerateColumns="True"/>
+            </TabItem>
+            <TabItem Header="Склады">
+                <DataGrid x:Name="WarehouseGrid" AutoGenerateColumns="True"/>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>

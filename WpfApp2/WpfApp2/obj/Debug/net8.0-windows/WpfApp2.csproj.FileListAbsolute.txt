@@ -1,0 +1,10 @@
+C:\Users\Марс\source\repos\WpfApp2\WpfApp2\obj\Debug\net8.0-windows\WpfApp2.csproj.AssemblyReference.cache
+C:\Users\Марс\source\repos\WpfApp2\WpfApp2\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\Марс\source\repos\WpfApp2\WpfApp2\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\Марс\source\repos\WpfApp2\WpfApp2\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Марс\source\repos\WpfApp2\WpfApp2\obj\Debug\net8.0-windows\WpfApp2_MarkupCompile.cache
+C:\Users\Марс\source\repos\WpfApp2\WpfApp2\obj\Debug\net8.0-windows\WpfApp2.g.resources
+C:\Users\Марс\source\repos\WpfApp2\WpfApp2\obj\Debug\net8.0-windows\WpfApp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\WpfApp2\WpfApp2\obj\Debug\net8.0-windows\WpfApp2.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\WpfApp2\WpfApp2\obj\Debug\net8.0-windows\WpfApp2.AssemblyInfo.cs
+C:\Users\Марс\source\repos\WpfApp2\WpfApp2\obj\Debug\net8.0-windows\WpfApp2.csproj.CoreCompileInputs.cache

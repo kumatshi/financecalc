@@ -1,0 +1,13 @@
+﻿<Window x:Class="WpfAppDatabase.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Газпром Межрегионгаз Оренбург" Height="450" Width="800">
+    <Grid>
+        <StackPanel>
+            <Button Content="Склады"  Width="200" Margin="10"/>
+            <Button Content="Клиенты" Width="200" Margin="10"/>
+            <Button Content="Договора" Width="200" Margin="10"/>
+            <Button Content="Операции" Width="200" Margin="10"/>
+        </StackPanel>
+    </Grid>
+</Window>

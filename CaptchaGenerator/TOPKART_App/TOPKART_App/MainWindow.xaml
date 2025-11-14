@@ -1,0 +1,37 @@
+﻿<Window x:Class="TOPKART_App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TOPKART_App"
+        mc:Ignorable="d"
+        Title="Filter Data" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="Auto" />
+        </Grid.ColumnDefinitions>
+
+        <!-- ComboBox for Table Selection -->
+        <ComboBox Name="tableComboBox" Width="200" Height="30" VerticalAlignment="Top" Margin="10"
+                  Grid.Row="0" Grid.Column="0" SelectionChanged="OnTableSelectionChanged"/>
+
+        <!-- TextBox for Filter Input -->
+        <TextBox Name="filterTextBox" Width="200" Height="30" VerticalAlignment="Top" Margin="10"
+                 Grid.Row="0" Grid.Column="1" KeyUp="OnFilterTextChanged" />
+
+        <!-- DataGrid to display data -->
+        <DataGrid Name="dataGrid" Margin="10" Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2" />
+
+        <!-- Button to Generate PDF -->
+        <Button Content="Генерация отчёта в PDF" Margin="10" Grid.Row="1" Grid.Column="2" VerticalAlignment="Bottom" Click="GeneratePDFbutton_Click"/>
+
+        <!-- Button to connect with developer -->
+        <Button Content="Связь с разработчиком" Margin="10" Grid.Row="0" Grid.Column="2" VerticalAlignment="Top" Click="ConnectWithDeveloper_Click"/>
+    </Grid>
+</Window>

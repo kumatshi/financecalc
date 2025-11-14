@@ -1,0 +1,14 @@
+C:\Users\Марс\source\repos\MemoryAnalysis\MemoryAnalysis\bin\Debug\net8.0\MemoryAnalysis.exe
+C:\Users\Марс\source\repos\MemoryAnalysis\MemoryAnalysis\bin\Debug\net8.0\MemoryAnalysis.deps.json
+C:\Users\Марс\source\repos\MemoryAnalysis\MemoryAnalysis\bin\Debug\net8.0\MemoryAnalysis.runtimeconfig.json
+C:\Users\Марс\source\repos\MemoryAnalysis\MemoryAnalysis\bin\Debug\net8.0\MemoryAnalysis.dll
+C:\Users\Марс\source\repos\MemoryAnalysis\MemoryAnalysis\bin\Debug\net8.0\MemoryAnalysis.pdb
+C:\Users\Марс\source\repos\MemoryAnalysis\MemoryAnalysis\obj\Debug\net8.0\MemoryAnalysis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\MemoryAnalysis\MemoryAnalysis\obj\Debug\net8.0\MemoryAnalysis.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\MemoryAnalysis\MemoryAnalysis\obj\Debug\net8.0\MemoryAnalysis.AssemblyInfo.cs
+C:\Users\Марс\source\repos\MemoryAnalysis\MemoryAnalysis\obj\Debug\net8.0\MemoryAnalysis.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\MemoryAnalysis\MemoryAnalysis\obj\Debug\net8.0\MemoryAnalysis.dll
+C:\Users\Марс\source\repos\MemoryAnalysis\MemoryAnalysis\obj\Debug\net8.0\refint\MemoryAnalysis.dll
+C:\Users\Марс\source\repos\MemoryAnalysis\MemoryAnalysis\obj\Debug\net8.0\MemoryAnalysis.pdb
+C:\Users\Марс\source\repos\MemoryAnalysis\MemoryAnalysis\obj\Debug\net8.0\MemoryAnalysis.genruntimeconfig.cache
+C:\Users\Марс\source\repos\MemoryAnalysis\MemoryAnalysis\obj\Debug\net8.0\ref\MemoryAnalysis.dll

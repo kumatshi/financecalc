@@ -1,0 +1,22 @@
+﻿<Window x:Class="exambd.EditProductWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Edit Product" Height="300" Width="400">
+    <Grid Margin="10">
+        <StackPanel>
+            <Label Content="Name:" />
+            <TextBox Name="NameTextBox" />
+
+            <Label Content="Price:" Margin="0,10,0,0" />
+            <TextBox Name="PriceTextBox" />
+
+            <Label Content="Stock:" Margin="0,10,0,0" />
+            <TextBox Name="StockTextBox" />
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20,0,0">
+                <Button Content="Save" Click="SaveButton_Click" Width="80" Margin="5" />
+                <Button Content="Cancel" Click="CancelButton_Click" Width="80" Margin="5" />
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

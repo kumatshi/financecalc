@@ -1,0 +1,14 @@
+C:\Users\Марс\source\repos\pz_1_t.m\pz_1_t.m\bin\Debug\net8.0\pz_1_t.m.exe
+C:\Users\Марс\source\repos\pz_1_t.m\pz_1_t.m\bin\Debug\net8.0\pz_1_t.m.deps.json
+C:\Users\Марс\source\repos\pz_1_t.m\pz_1_t.m\bin\Debug\net8.0\pz_1_t.m.runtimeconfig.json
+C:\Users\Марс\source\repos\pz_1_t.m\pz_1_t.m\bin\Debug\net8.0\pz_1_t.m.dll
+C:\Users\Марс\source\repos\pz_1_t.m\pz_1_t.m\bin\Debug\net8.0\pz_1_t.m.pdb
+C:\Users\Марс\source\repos\pz_1_t.m\pz_1_t.m\obj\Debug\net8.0\pz_1_t.m.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\pz_1_t.m\pz_1_t.m\obj\Debug\net8.0\pz_1_t.m.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\pz_1_t.m\pz_1_t.m\obj\Debug\net8.0\pz_1_t.m.AssemblyInfo.cs
+C:\Users\Марс\source\repos\pz_1_t.m\pz_1_t.m\obj\Debug\net8.0\pz_1_t.m.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\pz_1_t.m\pz_1_t.m\obj\Debug\net8.0\pz_1_t.m.dll
+C:\Users\Марс\source\repos\pz_1_t.m\pz_1_t.m\obj\Debug\net8.0\refint\pz_1_t.m.dll
+C:\Users\Марс\source\repos\pz_1_t.m\pz_1_t.m\obj\Debug\net8.0\pz_1_t.m.pdb
+C:\Users\Марс\source\repos\pz_1_t.m\pz_1_t.m\obj\Debug\net8.0\pz_1_t.m.genruntimeconfig.cache
+C:\Users\Марс\source\repos\pz_1_t.m\pz_1_t.m\obj\Debug\net8.0\ref\pz_1_t.m.dll

@@ -1,0 +1,11 @@
+C:\Users\Марс\source\repos\TextProcessingLegacy\TextProcessingLegacy\bin\Debug\net8.0\TextProcessingLegacy.deps.json
+C:\Users\Марс\source\repos\TextProcessingLegacy\TextProcessingLegacy\bin\Debug\net8.0\TextProcessingLegacy.dll
+C:\Users\Марс\source\repos\TextProcessingLegacy\TextProcessingLegacy\bin\Debug\net8.0\TextProcessingLegacy.pdb
+C:\Users\Марс\source\repos\TextProcessingLegacy\TextProcessingLegacy\obj\Debug\net8.0\TextProcessingLegacy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\TextProcessingLegacy\TextProcessingLegacy\obj\Debug\net8.0\TextProcessingLegacy.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\TextProcessingLegacy\TextProcessingLegacy\obj\Debug\net8.0\TextProcessingLegacy.AssemblyInfo.cs
+C:\Users\Марс\source\repos\TextProcessingLegacy\TextProcessingLegacy\obj\Debug\net8.0\TextProcessingLegacy.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\TextProcessingLegacy\TextProcessingLegacy\obj\Debug\net8.0\TextProcessingLegacy.dll
+C:\Users\Марс\source\repos\TextProcessingLegacy\TextProcessingLegacy\obj\Debug\net8.0\refint\TextProcessingLegacy.dll
+C:\Users\Марс\source\repos\TextProcessingLegacy\TextProcessingLegacy\obj\Debug\net8.0\TextProcessingLegacy.pdb
+C:\Users\Марс\source\repos\TextProcessingLegacy\TextProcessingLegacy\obj\Debug\net8.0\ref\TextProcessingLegacy.dll

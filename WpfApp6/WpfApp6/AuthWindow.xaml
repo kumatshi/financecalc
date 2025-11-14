@@ -1,0 +1,24 @@
+﻿<Window x:Class="WpfApp6.AuthWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp6"
+        mc:Ignorable="d"
+        Title="Login" Height="350" Width="400">
+    <Grid>
+        <StackPanel Margin="10">
+            <Label Content="Логин:" />
+            <TextBox Name="LoginTextBox" />
+            <Label Content="Пароль:" />
+            <PasswordBox Name="PasswordBox" />
+            <StackPanel Name="CaptchaPanel" Visibility="Collapsed">
+                <Label Content="Введите капчу:" />
+                <Image Name="CaptchaImage" Height="100" Width="300" Stretch="Fill" Margin="5"/>
+                <TextBox Name="CaptchaTextBox" />
+            </StackPanel>
+            <Label Content="" Height="16" />
+            <Button Content="Войти" Background="DarkGreen" Foreground="White" Click="LoginButton_Click" Height="28" />
+        </StackPanel>
+    </Grid>
+</Window>

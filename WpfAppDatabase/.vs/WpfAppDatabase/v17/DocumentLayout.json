@@ -1,0 +1,124 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfAppDatabase\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98720E3C-7F59-49D3-8462-D8D1A7FB13B2}|WpfAppDatabase\\WpfAppDatabase.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\wpfappdatabase\\wpfappdatabase\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{98720E3C-7F59-49D3-8462-D8D1A7FB13B2}|WpfAppDatabase\\WpfAppDatabase.csproj|solutionrelative:wpfappdatabase\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98720E3C-7F59-49D3-8462-D8D1A7FB13B2}|WpfAppDatabase\\WpfAppDatabase.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\wpfappdatabase\\wpfappdatabase\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{98720E3C-7F59-49D3-8462-D8D1A7FB13B2}|WpfAppDatabase\\WpfAppDatabase.csproj|solutionrelative:wpfappdatabase\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98720E3C-7F59-49D3-8462-D8D1A7FB13B2}|WpfAppDatabase\\WpfAppDatabase.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\wpfappdatabase\\wpfappdatabase\\warehouseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98720E3C-7F59-49D3-8462-D8D1A7FB13B2}|WpfAppDatabase\\WpfAppDatabase.csproj|solutionrelative:wpfappdatabase\\warehouseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98720E3C-7F59-49D3-8462-D8D1A7FB13B2}|WpfAppDatabase\\WpfAppDatabase.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\wpfappdatabase\\wpfappdatabase\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98720E3C-7F59-49D3-8462-D8D1A7FB13B2}|WpfAppDatabase\\WpfAppDatabase.csproj|solutionrelative:wpfappdatabase\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98720E3C-7F59-49D3-8462-D8D1A7FB13B2}|WpfAppDatabase\\WpfAppDatabase.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\wpfappdatabase\\wpfappdatabase\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98720E3C-7F59-49D3-8462-D8D1A7FB13B2}|WpfAppDatabase\\WpfAppDatabase.csproj|solutionrelative:wpfappdatabase\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98720E3C-7F59-49D3-8462-D8D1A7FB13B2}|WpfAppDatabase\\WpfAppDatabase.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\wpfappdatabase\\wpfappdatabase\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98720E3C-7F59-49D3-8462-D8D1A7FB13B2}|WpfAppDatabase\\WpfAppDatabase.csproj|solutionrelative:wpfappdatabase\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfAppDatabase\\WpfAppDatabase\\App.xaml",
+              "RelativeDocumentMoniker": "WpfAppDatabase\\App.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfAppDatabase\\WpfAppDatabase\\App.xaml",
+              "RelativeToolTip": "WpfAppDatabase\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-15T17:56:21.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WarehouseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfAppDatabase\\WpfAppDatabase\\WarehouseViewModel.cs",
+              "RelativeDocumentMoniker": "WpfAppDatabase\\WarehouseViewModel.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfAppDatabase\\WpfAppDatabase\\WarehouseViewModel.cs",
+              "RelativeToolTip": "WpfAppDatabase\\WarehouseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-15T17:52:20.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Warehouse.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfAppDatabase\\WpfAppDatabase\\Warehouse.cs",
+              "RelativeDocumentMoniker": "WpfAppDatabase\\Warehouse.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfAppDatabase\\WpfAppDatabase\\Warehouse.cs",
+              "RelativeToolTip": "WpfAppDatabase\\Warehouse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-15T17:51:57.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfAppDatabase\\WpfAppDatabase\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "WpfAppDatabase\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfAppDatabase\\WpfAppDatabase\\DatabaseHelper.cs",
+              "RelativeToolTip": "WpfAppDatabase\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-15T17:51:31.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfAppDatabase\\WpfAppDatabase\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfAppDatabase\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfAppDatabase\\WpfAppDatabase\\MainWindow.xaml",
+              "RelativeToolTip": "WpfAppDatabase\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-15T17:49:40.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfAppDatabase\\WpfAppDatabase\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfAppDatabase\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\WpfAppDatabase\\WpfAppDatabase\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfAppDatabase\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-15T17:49:39.953Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

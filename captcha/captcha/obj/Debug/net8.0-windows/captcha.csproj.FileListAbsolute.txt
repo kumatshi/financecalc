@@ -1,0 +1,15 @@
+C:\Users\Марс\source\repos\captcha\captcha\bin\Debug\net8.0-windows\captcha.deps.json
+C:\Users\Марс\source\repos\captcha\captcha\bin\Debug\net8.0-windows\captcha.dll
+C:\Users\Марс\source\repos\captcha\captcha\bin\Debug\net8.0-windows\captcha.pdb
+C:\Users\Марс\source\repos\captcha\captcha\obj\Debug\net8.0-windows\captcha.baml
+C:\Users\Марс\source\repos\captcha\captcha\obj\Debug\net8.0-windows\captcha.g.cs
+C:\Users\Марс\source\repos\captcha\captcha\obj\Debug\net8.0-windows\captcha_MarkupCompile.cache
+C:\Users\Марс\source\repos\captcha\captcha\obj\Debug\net8.0-windows\captcha.g.resources
+C:\Users\Марс\source\repos\captcha\captcha\obj\Debug\net8.0-windows\captcha.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\captcha\captcha\obj\Debug\net8.0-windows\captcha.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\captcha\captcha\obj\Debug\net8.0-windows\captcha.AssemblyInfo.cs
+C:\Users\Марс\source\repos\captcha\captcha\obj\Debug\net8.0-windows\captcha.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\captcha\captcha\obj\Debug\net8.0-windows\captcha.dll
+C:\Users\Марс\source\repos\captcha\captcha\obj\Debug\net8.0-windows\refint\captcha.dll
+C:\Users\Марс\source\repos\captcha\captcha\obj\Debug\net8.0-windows\captcha.pdb
+C:\Users\Марс\source\repos\captcha\captcha\obj\Debug\net8.0-windows\ref\captcha.dll

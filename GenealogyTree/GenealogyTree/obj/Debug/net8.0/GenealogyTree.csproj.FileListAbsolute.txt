@@ -1,0 +1,14 @@
+C:\Users\Марс\source\repos\GenealogyTree\GenealogyTree\bin\Debug\net8.0\GenealogyTree.exe
+C:\Users\Марс\source\repos\GenealogyTree\GenealogyTree\bin\Debug\net8.0\GenealogyTree.deps.json
+C:\Users\Марс\source\repos\GenealogyTree\GenealogyTree\bin\Debug\net8.0\GenealogyTree.runtimeconfig.json
+C:\Users\Марс\source\repos\GenealogyTree\GenealogyTree\bin\Debug\net8.0\GenealogyTree.dll
+C:\Users\Марс\source\repos\GenealogyTree\GenealogyTree\bin\Debug\net8.0\GenealogyTree.pdb
+C:\Users\Марс\source\repos\GenealogyTree\GenealogyTree\obj\Debug\net8.0\GenealogyTree.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\GenealogyTree\GenealogyTree\obj\Debug\net8.0\GenealogyTree.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\GenealogyTree\GenealogyTree\obj\Debug\net8.0\GenealogyTree.AssemblyInfo.cs
+C:\Users\Марс\source\repos\GenealogyTree\GenealogyTree\obj\Debug\net8.0\GenealogyTree.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\GenealogyTree\GenealogyTree\obj\Debug\net8.0\GenealogyTree.dll
+C:\Users\Марс\source\repos\GenealogyTree\GenealogyTree\obj\Debug\net8.0\refint\GenealogyTree.dll
+C:\Users\Марс\source\repos\GenealogyTree\GenealogyTree\obj\Debug\net8.0\GenealogyTree.pdb
+C:\Users\Марс\source\repos\GenealogyTree\GenealogyTree\obj\Debug\net8.0\GenealogyTree.genruntimeconfig.cache
+C:\Users\Марс\source\repos\GenealogyTree\GenealogyTree\obj\Debug\net8.0\ref\GenealogyTree.dll

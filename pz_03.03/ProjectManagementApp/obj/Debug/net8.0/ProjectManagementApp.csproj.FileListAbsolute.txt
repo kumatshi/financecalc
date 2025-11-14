@@ -1,0 +1,14 @@
+C:\Users\Марс\source\repos\pz_03.03\ProjectManagementApp\obj\Debug\net8.0\ProjectManagementApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\pz_03.03\ProjectManagementApp\obj\Debug\net8.0\ProjectManagementApp.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\pz_03.03\ProjectManagementApp\obj\Debug\net8.0\ProjectManagementApp.AssemblyInfo.cs
+C:\Users\Марс\source\repos\pz_03.03\ProjectManagementApp\obj\Debug\net8.0\ProjectManagementApp.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\pz_03.03\ProjectManagementApp\bin\Debug\net8.0\ProjectManagementApp.exe
+C:\Users\Марс\source\repos\pz_03.03\ProjectManagementApp\bin\Debug\net8.0\ProjectManagementApp.deps.json
+C:\Users\Марс\source\repos\pz_03.03\ProjectManagementApp\bin\Debug\net8.0\ProjectManagementApp.runtimeconfig.json
+C:\Users\Марс\source\repos\pz_03.03\ProjectManagementApp\bin\Debug\net8.0\ProjectManagementApp.dll
+C:\Users\Марс\source\repos\pz_03.03\ProjectManagementApp\bin\Debug\net8.0\ProjectManagementApp.pdb
+C:\Users\Марс\source\repos\pz_03.03\ProjectManagementApp\obj\Debug\net8.0\ProjectManagementApp.dll
+C:\Users\Марс\source\repos\pz_03.03\ProjectManagementApp\obj\Debug\net8.0\refint\ProjectManagementApp.dll
+C:\Users\Марс\source\repos\pz_03.03\ProjectManagementApp\obj\Debug\net8.0\ProjectManagementApp.pdb
+C:\Users\Марс\source\repos\pz_03.03\ProjectManagementApp\obj\Debug\net8.0\ProjectManagementApp.genruntimeconfig.cache
+C:\Users\Марс\source\repos\pz_03.03\ProjectManagementApp\obj\Debug\net8.0\ref\ProjectManagementApp.dll

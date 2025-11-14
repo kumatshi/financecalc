@@ -1,0 +1,15 @@
+﻿<Window x:Class="Notepad.MainWindow"
+         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+         Title="Notepad" Height="400" Width="600" Background="DarkGreen">
+    <Grid>
+        <RichTextBox Name="MainTextBox" VerticalAlignment="Top" Height="269" Margin="10,25,10,0" Background="White" BorderThickness="1" BorderBrush="Gray"/>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,0,0,20">
+            <Button Content="B" Click="BoldButton_Click" FontWeight="Bold" Width="40" Height="40" Background="DarkSeaGreen" Foreground="Black" BorderThickness="0" Margin="5"/>
+            <Button Content="I" Click="ItalicButton_Click" FontStyle="Italic" Width="40" Height="40" Background="DarkSeaGreen" Foreground="Black" BorderThickness="0" Margin="5"/>
+            <Button Content="U" Click="UnderlineButton_Click" Width="40" Height="40" Background="DarkSeaGreen" Foreground="Black" BorderThickness="0" Margin="5"/>
+            <Button Content="Зафиксировать" Click="FixButton_Click" Width="120" Height="40" Background="LimeGreen" Foreground="BLACK" BorderThickness="0" Margin="5"/>
+            <Button Content="Отменить" Click="UndoButton_Click" Width="120" Height="40" Background="PaleGreen" Foreground="Black" BorderThickness="0" Margin="5"/>
+        </StackPanel>
+    </Grid>
+</Window>

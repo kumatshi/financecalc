@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Notepad\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33692F5F-EA74-48E1-83AF-2224185A1B59}|Notepad\\Notepad.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\notepad\\notepad\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{33692F5F-EA74-48E1-83AF-2224185A1B59}|Notepad\\Notepad.csproj|solutionrelative:notepad\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33692F5F-EA74-48E1-83AF-2224185A1B59}|Notepad\\Notepad.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\notepad\\notepad\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33692F5F-EA74-48E1-83AF-2224185A1B59}|Notepad\\Notepad.csproj|solutionrelative:notepad\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Notepad\\Notepad\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Notepad\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Notepad\\Notepad\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Notepad\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-01T19:46:35.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Notepad\\Notepad\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Notepad\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Notepad\\Notepad\\MainWindow.xaml",
+              "RelativeToolTip": "Notepad\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-02-02T11:12:10.83Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+﻿<Window x:Class="ZhelenApp.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Авторизация" Height="378" Width="400"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <StackPanel VerticalAlignment="Center">
+            <TextBlock Text="Имя пользователя" Margin="10"/>
+            <TextBox x:Name="UsernameTextBox" Margin="10"/>
+
+            <TextBlock Text="Пароль" Margin="10"/>
+            <PasswordBox x:Name="PasswordBox" Margin="10"/>
+
+            <Button Content="Login" Width="200" Margin="10,150,10,10" Click="OnLoginButtonClick"/>
+
+            <Button Content="Создать пользователя" Click="OnCreateUserButtonClick" Width="150" HorizontalAlignment="Center" Margin="10"/>
+        </StackPanel>
+    </Grid>
+</Window>

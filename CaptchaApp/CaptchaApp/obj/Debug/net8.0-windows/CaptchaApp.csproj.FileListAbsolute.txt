@@ -1,0 +1,4 @@
+C:\Users\Марс\source\repos\CaptchaApp\CaptchaApp\obj\Debug\net8.0-windows\CaptchaWindow.baml
+C:\Users\Марс\source\repos\CaptchaApp\CaptchaApp\obj\Debug\net8.0-windows\CaptchaWindow.g.cs
+C:\Users\Марс\source\repos\CaptchaApp\CaptchaApp\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Марс\source\repos\CaptchaApp\CaptchaApp\obj\Debug\net8.0-windows\CaptchaApp_MarkupCompile.cache

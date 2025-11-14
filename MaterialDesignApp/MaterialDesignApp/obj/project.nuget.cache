@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "gggg/cEF6oI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Марс\\source\\repos\\MaterialDesignApp\\MaterialDesignApp\\MaterialDesignApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Марс\\.nuget\\packages\\materialdesigncolors\\3.1.0\\materialdesigncolors.3.1.0.nupkg.sha512",
+    "C:\\Users\\Марс\\.nuget\\packages\\materialdesignthemes\\5.1.0\\materialdesignthemes.5.1.0.nupkg.sha512",
+    "C:\\Users\\Марс\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.39\\microsoft.xaml.behaviors.wpf.1.1.39.nupkg.sha512"
+  ],
+  "logs": []
+}

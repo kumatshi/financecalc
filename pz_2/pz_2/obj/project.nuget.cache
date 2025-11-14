@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "8wb+1p/hYeI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Марс\\source\\repos\\pz_2\\pz_2\\pz_2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Марс\\.nuget\\packages\\scottplot\\5.0.43\\scottplot.5.0.43.nupkg.sha512",
+    "C:\\Users\\Марс\\.nuget\\packages\\skiasharp\\2.88.8\\skiasharp.2.88.8.nupkg.sha512",
+    "C:\\Users\\Марс\\.nuget\\packages\\skiasharp.nativeassets.linux.nodependencies\\2.88.8\\skiasharp.nativeassets.linux.nodependencies.2.88.8.nupkg.sha512",
+    "C:\\Users\\Марс\\.nuget\\packages\\skiasharp.nativeassets.macos\\2.88.8\\skiasharp.nativeassets.macos.2.88.8.nupkg.sha512",
+    "C:\\Users\\Марс\\.nuget\\packages\\skiasharp.nativeassets.win32\\2.88.8\\skiasharp.nativeassets.win32.2.88.8.nupkg.sha512"
+  ],
+  "logs": []
+}

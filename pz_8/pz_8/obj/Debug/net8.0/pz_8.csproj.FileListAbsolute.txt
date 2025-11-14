@@ -1,0 +1,14 @@
+C:\Users\Марс\source\repos\pz_8\pz_8\bin\Debug\net8.0\pz_8.exe
+C:\Users\Марс\source\repos\pz_8\pz_8\bin\Debug\net8.0\pz_8.deps.json
+C:\Users\Марс\source\repos\pz_8\pz_8\bin\Debug\net8.0\pz_8.runtimeconfig.json
+C:\Users\Марс\source\repos\pz_8\pz_8\bin\Debug\net8.0\pz_8.dll
+C:\Users\Марс\source\repos\pz_8\pz_8\bin\Debug\net8.0\pz_8.pdb
+C:\Users\Марс\source\repos\pz_8\pz_8\obj\Debug\net8.0\pz_8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\pz_8\pz_8\obj\Debug\net8.0\pz_8.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\pz_8\pz_8\obj\Debug\net8.0\pz_8.AssemblyInfo.cs
+C:\Users\Марс\source\repos\pz_8\pz_8\obj\Debug\net8.0\pz_8.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\pz_8\pz_8\obj\Debug\net8.0\pz_8.dll
+C:\Users\Марс\source\repos\pz_8\pz_8\obj\Debug\net8.0\refint\pz_8.dll
+C:\Users\Марс\source\repos\pz_8\pz_8\obj\Debug\net8.0\pz_8.pdb
+C:\Users\Марс\source\repos\pz_8\pz_8\obj\Debug\net8.0\pz_8.genruntimeconfig.cache
+C:\Users\Марс\source\repos\pz_8\pz_8\obj\Debug\net8.0\ref\pz_8.dll

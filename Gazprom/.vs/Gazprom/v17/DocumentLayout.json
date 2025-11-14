@@ -1,0 +1,367 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\recoverywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\recoverywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\recoverywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\recoverywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\warehousewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\warehousewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\warehousewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\warehousewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\warehouseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\warehouseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\contractswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\contractswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\productswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\productswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\productswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\productswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\gazpromcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\gazpromcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\contractswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\contractswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\gazprom\\gazprom\\gazprom.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{22BE8E41-0AA1-4CAA-8301-23BF454D3B14}|Gazprom\\Gazprom.csproj|solutionrelative:gazprom\\gazprom.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\Migrations\\20241225201337_AddUsersTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Gazprom\\Migrations\\20241225201337_AddUsersTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u041C\u0430\u0440\u0441\\.nuget\\packages\\epplus\\7.5.2\\readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\App.xaml",
+              "RelativeDocumentMoniker": "Gazprom\\App.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\App.xaml",
+              "RelativeToolTip": "Gazprom\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-17T11:30:31.569Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Gazprom\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Gazprom\\MainWindow.xaml.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAIwMoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T11:00:19.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "Gazprom\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\DatabaseHelper.cs",
+              "RelativeToolTip": "Gazprom\\DatabaseHelper.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwCYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T13:38:59.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RecoveryWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\RecoveryWindow.xaml",
+              "RelativeDocumentMoniker": "Gazprom\\RecoveryWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\RecoveryWindow.xaml",
+              "RelativeToolTip": "Gazprom\\RecoveryWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-25T20:10:43.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RecoveryWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\RecoveryWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Gazprom\\RecoveryWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\RecoveryWindow.xaml.cs",
+              "RelativeToolTip": "Gazprom\\RecoveryWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T16:04:20.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WarehouseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\WarehouseViewModel.cs",
+              "RelativeDocumentMoniker": "Gazprom\\WarehouseViewModel.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\WarehouseViewModel.cs",
+              "RelativeToolTip": "Gazprom\\WarehouseViewModel.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-18T19:06:05.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Gazprom\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\MainWindow.xaml",
+              "RelativeToolTip": "Gazprom\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-25T20:44:20.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Warehouse.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\Warehouse.cs",
+              "RelativeDocumentMoniker": "Gazprom\\Warehouse.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\Warehouse.cs",
+              "RelativeToolTip": "Gazprom\\Warehouse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T13:40:00.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\User.cs",
+              "RelativeDocumentMoniker": "Gazprom\\User.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\User.cs",
+              "RelativeToolTip": "Gazprom\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T19:53:32.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WarehouseWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\WarehouseWindow.xaml",
+              "RelativeDocumentMoniker": "Gazprom\\WarehouseWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\WarehouseWindow.xaml",
+              "RelativeToolTip": "Gazprom\\WarehouseWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-24T13:40:10.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WarehouseWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\WarehouseWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Gazprom\\WarehouseWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\WarehouseWindow.xaml.cs",
+              "RelativeToolTip": "Gazprom\\WarehouseWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T22:15:33.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\EmailService.cs",
+              "RelativeDocumentMoniker": "Gazprom\\EmailService.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\EmailService.cs",
+              "RelativeToolTip": "Gazprom\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T13:39:04.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ContractsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\ContractsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Gazprom\\ContractsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\ContractsWindow.xaml.cs",
+              "RelativeToolTip": "Gazprom\\ContractsWindow.xaml.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAswA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-24T13:38:54.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\ProductsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Gazprom\\ProductsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\ProductsWindow.xaml.cs",
+              "RelativeToolTip": "Gazprom\\ProductsWindow.xaml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T21:32:26.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\ProductsWindow.xaml",
+              "RelativeDocumentMoniker": "Gazprom\\ProductsWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\ProductsWindow.xaml",
+              "RelativeToolTip": "Gazprom\\ProductsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-25T21:32:21.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Gazprom\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "Gazprom\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowEsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T19:30:35.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GazpromContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\GazpromContext.cs",
+              "RelativeDocumentMoniker": "Gazprom\\GazpromContext.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\GazpromContext.cs",
+              "RelativeToolTip": "Gazprom\\GazpromContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T11:01:36.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "Gazprom\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\LoginWindow.xaml",
+              "RelativeToolTip": "Gazprom\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-16T16:06:36.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ContractsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\ContractsWindow.xaml",
+              "RelativeDocumentMoniker": "Gazprom\\ContractsWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\ContractsWindow.xaml",
+              "RelativeToolTip": "Gazprom\\ContractsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-18T19:06:18.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Gazprom.csproj",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\Gazprom.csproj",
+              "RelativeDocumentMoniker": "Gazprom\\Gazprom.csproj",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\Gazprom.csproj",
+              "RelativeToolTip": "Gazprom\\Gazprom.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-12-17T11:40:01.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20241225201337_AddUsersTable.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\Migrations\\20241225201337_AddUsersTable.cs",
+              "RelativeDocumentMoniker": "Gazprom\\Migrations\\20241225201337_AddUsersTable.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\Gazprom\\Gazprom\\Migrations\\20241225201337_AddUsersTable.cs",
+              "RelativeToolTip": "Gazprom\\Migrations\\20241225201337_AddUsersTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-25T20:13:37.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "readme.txt",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\.nuget\\packages\\epplus\\7.5.2\\readme.txt",
+              "RelativeDocumentMoniker": "..\\..\\..\\.nuget\\packages\\epplus\\7.5.2\\readme.txt",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\.nuget\\packages\\epplus\\7.5.2\\readme.txt",
+              "RelativeToolTip": "..\\..\\..\\.nuget\\packages\\epplus\\7.5.2\\readme.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-12-17T11:51:05.409Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

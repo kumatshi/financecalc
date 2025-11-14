@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\MaterialDesignApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{241681DF-2237-4A99-AC64-F0EDB39C8A78}|MaterialDesignApp\\MaterialDesignApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\materialdesignapp\\materialdesignapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{241681DF-2237-4A99-AC64-F0EDB39C8A78}|MaterialDesignApp\\MaterialDesignApp.csproj|solutionrelative:materialdesignapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{241681DF-2237-4A99-AC64-F0EDB39C8A78}|MaterialDesignApp\\MaterialDesignApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\materialdesignapp\\materialdesignapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{241681DF-2237-4A99-AC64-F0EDB39C8A78}|MaterialDesignApp\\MaterialDesignApp.csproj|solutionrelative:materialdesignapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{241681DF-2237-4A99-AC64-F0EDB39C8A78}|MaterialDesignApp\\MaterialDesignApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\materialdesignapp\\materialdesignapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{241681DF-2237-4A99-AC64-F0EDB39C8A78}|MaterialDesignApp\\MaterialDesignApp.csproj|solutionrelative:materialdesignapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\MaterialDesignApp\\MaterialDesignApp\\App.xaml",
+              "RelativeDocumentMoniker": "MaterialDesignApp\\App.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\MaterialDesignApp\\MaterialDesignApp\\App.xaml",
+              "RelativeToolTip": "MaterialDesignApp\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-11T12:25:18.668Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\MaterialDesignApp\\MaterialDesignApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MaterialDesignApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\MaterialDesignApp\\MaterialDesignApp\\MainWindow.xaml",
+              "RelativeToolTip": "MaterialDesignApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-11T12:21:35.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\MaterialDesignApp\\MaterialDesignApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MaterialDesignApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\MaterialDesignApp\\MaterialDesignApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MaterialDesignApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T12:21:30.22Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

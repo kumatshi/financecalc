@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicTacToeAI", "TicTacToeAI\TicTacToeAI.csproj", "{783B3ADB-580C-4377-8E84-B1979F459618}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{783B3ADB-580C-4377-8E84-B1979F459618}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{783B3ADB-580C-4377-8E84-B1979F459618}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{783B3ADB-580C-4377-8E84-B1979F459618}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{783B3ADB-580C-4377-8E84-B1979F459618}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {25DA66E8-3859-4E28-BFB3-F976DBB8E978}
+	EndGlobalSection
+EndGlobal

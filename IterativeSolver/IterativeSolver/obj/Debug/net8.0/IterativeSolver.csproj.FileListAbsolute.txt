@@ -1,0 +1,14 @@
+C:\Users\Марс\source\repos\IterativeSolver\IterativeSolver\bin\Debug\net8.0\IterativeSolver.exe
+C:\Users\Марс\source\repos\IterativeSolver\IterativeSolver\bin\Debug\net8.0\IterativeSolver.deps.json
+C:\Users\Марс\source\repos\IterativeSolver\IterativeSolver\bin\Debug\net8.0\IterativeSolver.runtimeconfig.json
+C:\Users\Марс\source\repos\IterativeSolver\IterativeSolver\bin\Debug\net8.0\IterativeSolver.dll
+C:\Users\Марс\source\repos\IterativeSolver\IterativeSolver\bin\Debug\net8.0\IterativeSolver.pdb
+C:\Users\Марс\source\repos\IterativeSolver\IterativeSolver\obj\Debug\net8.0\IterativeSolver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\IterativeSolver\IterativeSolver\obj\Debug\net8.0\IterativeSolver.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\IterativeSolver\IterativeSolver\obj\Debug\net8.0\IterativeSolver.AssemblyInfo.cs
+C:\Users\Марс\source\repos\IterativeSolver\IterativeSolver\obj\Debug\net8.0\IterativeSolver.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\IterativeSolver\IterativeSolver\obj\Debug\net8.0\IterativeSolver.dll
+C:\Users\Марс\source\repos\IterativeSolver\IterativeSolver\obj\Debug\net8.0\refint\IterativeSolver.dll
+C:\Users\Марс\source\repos\IterativeSolver\IterativeSolver\obj\Debug\net8.0\IterativeSolver.pdb
+C:\Users\Марс\source\repos\IterativeSolver\IterativeSolver\obj\Debug\net8.0\IterativeSolver.genruntimeconfig.cache
+C:\Users\Марс\source\repos\IterativeSolver\IterativeSolver\obj\Debug\net8.0\ref\IterativeSolver.dll

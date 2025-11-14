@@ -1,0 +1,14 @@
+C:\Users\Марс\source\repos\pz_03.03\ProjectSerializationApp\bin\Debug\net8.0\ProjectSerializationApp.exe
+C:\Users\Марс\source\repos\pz_03.03\ProjectSerializationApp\bin\Debug\net8.0\ProjectSerializationApp.deps.json
+C:\Users\Марс\source\repos\pz_03.03\ProjectSerializationApp\bin\Debug\net8.0\ProjectSerializationApp.runtimeconfig.json
+C:\Users\Марс\source\repos\pz_03.03\ProjectSerializationApp\bin\Debug\net8.0\ProjectSerializationApp.dll
+C:\Users\Марс\source\repos\pz_03.03\ProjectSerializationApp\bin\Debug\net8.0\ProjectSerializationApp.pdb
+C:\Users\Марс\source\repos\pz_03.03\ProjectSerializationApp\obj\Debug\net8.0\ProjectSerializationApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\pz_03.03\ProjectSerializationApp\obj\Debug\net8.0\ProjectSerializationApp.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\pz_03.03\ProjectSerializationApp\obj\Debug\net8.0\ProjectSerializationApp.AssemblyInfo.cs
+C:\Users\Марс\source\repos\pz_03.03\ProjectSerializationApp\obj\Debug\net8.0\ProjectSerializationApp.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\pz_03.03\ProjectSerializationApp\obj\Debug\net8.0\ProjectSerializationApp.dll
+C:\Users\Марс\source\repos\pz_03.03\ProjectSerializationApp\obj\Debug\net8.0\refint\ProjectSerializationApp.dll
+C:\Users\Марс\source\repos\pz_03.03\ProjectSerializationApp\obj\Debug\net8.0\ProjectSerializationApp.pdb
+C:\Users\Марс\source\repos\pz_03.03\ProjectSerializationApp\obj\Debug\net8.0\ProjectSerializationApp.genruntimeconfig.cache
+C:\Users\Марс\source\repos\pz_03.03\ProjectSerializationApp\obj\Debug\net8.0\ref\ProjectSerializationApp.dll

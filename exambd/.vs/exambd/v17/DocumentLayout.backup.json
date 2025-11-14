@@ -1,0 +1,284 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\addcustomerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\addcustomerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\addcustomerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\addcustomerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\addorderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\addorderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\addorderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\addorderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\addproductwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\addproductwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\addproductwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\addproductwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\editorderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\editorderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\editcustomerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\editcustomerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\editcustomerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\editcustomerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\editorderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\editorderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\editproductwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\editproductwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\editproductwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\editproductwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4496CE28-9D9E-429E-9165-F01A3F464AF7}|exambd\\exambd.csproj|solutionrelative:exambd\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddProductWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\AddProductWindow.xaml.cs",
+              "RelativeDocumentMoniker": "exambd\\AddProductWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\AddProductWindow.xaml.cs",
+              "RelativeToolTip": "exambd\\AddProductWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-27T11:57:33.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddOrderWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\AddOrderWindow.xaml",
+              "RelativeDocumentMoniker": "exambd\\AddOrderWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\AddOrderWindow.xaml",
+              "RelativeToolTip": "exambd\\AddOrderWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-27T12:01:17.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddOrderWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\AddOrderWindow.xaml.cs",
+              "RelativeDocumentMoniker": "exambd\\AddOrderWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\AddOrderWindow.xaml.cs",
+              "RelativeToolTip": "exambd\\AddOrderWindow.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAgwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-27T12:01:57.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddCustomerWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\AddCustomerWindow.xaml",
+              "RelativeDocumentMoniker": "exambd\\AddCustomerWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\AddCustomerWindow.xaml",
+              "RelativeToolTip": "exambd\\AddCustomerWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-27T11:48:48.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddCustomerWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\AddCustomerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "exambd\\AddCustomerWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\AddCustomerWindow.xaml.cs",
+              "RelativeToolTip": "exambd\\AddCustomerWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-27T11:49:15.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddProductWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\AddProductWindow.xaml",
+              "RelativeDocumentMoniker": "exambd\\AddProductWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\AddProductWindow.xaml",
+              "RelativeToolTip": "exambd\\AddProductWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-27T11:57:08.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\App.xaml",
+              "RelativeDocumentMoniker": "exambd\\App.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\App.xaml",
+              "RelativeToolTip": "exambd\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-27T12:15:11.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "exambd\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\DatabaseHelper.cs",
+              "RelativeToolTip": "exambd\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-27T11:13:40.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "exambd\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\MainWindow.xaml.cs",
+              "RelativeToolTip": "exambd\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAkwG0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T07:00:45.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EditOrderWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\EditOrderWindow.xaml",
+              "RelativeDocumentMoniker": "exambd\\EditOrderWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\EditOrderWindow.xaml",
+              "RelativeToolTip": "exambd\\EditOrderWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-28T07:01:20.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EditCustomerWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\EditCustomerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "exambd\\EditCustomerWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\EditCustomerWindow.xaml.cs",
+              "RelativeToolTip": "exambd\\EditCustomerWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-27T11:50:40.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EditCustomerWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\EditCustomerWindow.xaml",
+              "RelativeDocumentMoniker": "exambd\\EditCustomerWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\EditCustomerWindow.xaml",
+              "RelativeToolTip": "exambd\\EditCustomerWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-28T07:02:15.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EditOrderWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\EditOrderWindow.xaml.cs",
+              "RelativeDocumentMoniker": "exambd\\EditOrderWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\EditOrderWindow.xaml.cs",
+              "RelativeToolTip": "exambd\\EditOrderWindow.xaml.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAkwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T07:01:32.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EditProductWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\EditProductWindow.xaml.cs",
+              "RelativeDocumentMoniker": "exambd\\EditProductWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\EditProductWindow.xaml.cs",
+              "RelativeToolTip": "exambd\\EditProductWindow.xaml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-27T12:00:49.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EditProductWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\EditProductWindow.xaml",
+              "RelativeDocumentMoniker": "exambd\\EditProductWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\EditProductWindow.xaml",
+              "RelativeToolTip": "exambd\\EditProductWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-27T12:00:05.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "exambd\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\exambd\\exambd\\MainWindow.xaml",
+              "RelativeToolTip": "exambd\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-27T11:34:57.279Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\TicTacToeConsoleAI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9895975-380B-41E7-8987-00D20F81B1FE}|TicTacToeConsoleAI\\TicTacToeConsoleAI.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\tictactoeconsoleai\\tictactoeconsoleai\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9895975-380B-41E7-8987-00D20F81B1FE}|TicTacToeConsoleAI\\TicTacToeConsoleAI.csproj|solutionrelative:tictactoeconsoleai\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\TicTacToeConsoleAI\\TicTacToeConsoleAI\\Program.cs",
+              "RelativeDocumentMoniker": "TicTacToeConsoleAI\\Program.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\TicTacToeConsoleAI\\TicTacToeConsoleAI\\Program.cs",
+              "RelativeToolTip": "TicTacToeConsoleAI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T22:27:04.493Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

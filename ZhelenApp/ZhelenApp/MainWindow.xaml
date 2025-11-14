@@ -1,0 +1,73 @@
+﻿<Window x:Class="ZhelenApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ZhelenApp - Управление данными" Height="750" Width="1200"
+        Background="#2C3E50" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <TabControl Margin="10">
+            <!-- Вкладка Продукты -->
+            <TabItem Header="Продукты">
+                <StackPanel Margin="10">
+                    
+
+                    <!-- Таблица продуктов -->
+                    <DataGrid x:Name="ProductsDataGrid" AutoGenerateColumns="True" Margin="10" Visibility="Visible"/>
+
+
+                    <!-- Панель кнопок -->
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0">
+                        <Button Content="Добавить" Width="150" Margin="10" Click="AddProduct"/>
+                        <Button Content="Редактировать" Width="150" Margin="10" Click="EditProduct"/>
+                        <Button Content="Удалить" Width="150" Margin="10" Click="DeleteProduct"/>
+                        <Button Content="Экспорт в PDF" Width="150" Margin="10" Click="ExportProductsToPDF"/>
+                    </StackPanel>
+                </StackPanel>
+            </TabItem>
+
+            <!-- Вкладка Клиенты -->
+            <TabItem Header="Клиенты">
+                <StackPanel Margin="10">
+                    <!-- Панель фильтрации -->
+                    
+
+                    <!-- Таблица клиентов -->
+                    <DataGrid x:Name="CustomersDataGrid" AutoGenerateColumns="True" Height="400" Margin="0,0,0,10" Visibility="Visible"/>
+
+                    <!-- Панель кнопок -->
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0">
+                        <Button Content="Добавить" Width="150" Margin="10" Click="AddCustomer"/>
+                        <Button Content="Редактировать" Width="150" Margin="10" Click="EditCustomer"/>
+                        <Button Content="Удалить" Width="150" Margin="10" Click="DeleteCustomer"/>
+                        <Button Content="Экспорт в PDF" Width="150" Margin="10" Click="ExportCustomersToPDF"/>
+                    </StackPanel>
+                </StackPanel>
+            </TabItem>
+
+            <!-- Вкладка Заказы -->
+            <TabItem Header="Заказы">
+                <StackPanel Margin="10">
+                    <!-- Панель фильтрации -->
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                        <TextBox x:Name="OrderFilter" Width="300" Text="Поиск заказа" Margin="0,0,10,0"/>
+                        <Button Content="Сбросить фильтр" Width="150" Click="ResetOrderFilter"/>
+                    </StackPanel>
+
+                    <!-- Таблица заказов -->
+                    <DataGrid x:Name="OrdersDataGrid" AutoGenerateColumns="True" Height="400" Margin="0,0,0,10" Visibility="Visible"/>
+
+                    <!-- Панель кнопок -->
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0">
+                        <Button Content="Добавить" Width="150" Margin="10" Click="AddOrder"/>
+                        <Button Content="Редактировать" Width="150" Margin="10" Click="EditOrder"/>
+                        <Button Content="Удалить" Width="150" Margin="10" Click="DeleteOrder"/>
+                        <Button Content="Экспорт в PDF" Width="150" Margin="10" Click="ExportOrdersToPDF"/>
+                        <Button x:Name="AddProductButton" Content="Добавить продукт" Click="AddProduct"/>
+                        <Button x:Name="EditProductButton" Content="Редактировать продукт" Click="EditProduct"/>
+                        <Button x:Name="DeleteProductButton" Content="Удалить продукт" Click="DeleteProduct"/>
+
+                    </StackPanel>
+                </StackPanel>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>

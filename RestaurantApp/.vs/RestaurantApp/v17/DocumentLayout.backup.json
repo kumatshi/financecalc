@@ -1,0 +1,288 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\migrations\\20241228065337_addroletouser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\migrations\\20241228065337_addroletouser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\adduserwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\adduserwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\restaurantcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\restaurantapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\restaurantapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\orderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\orderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|c:\\users\\\u043C\u0430\u0440\u0441\\source\\repos\\restaurantapp\\restaurantapp\\adduserwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CEE97ED6-79A5-4143-A43C-13131E84C807}|RestaurantApp\\RestaurantApp.csproj|solutionrelative:restaurantapp\\adduserwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20241228065337_AddRoleToUser.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\Migrations\\20241228065337_AddRoleToUser.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Migrations\\20241228065337_AddRoleToUser.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\Migrations\\20241228065337_AddRoleToUser.cs",
+              "RelativeToolTip": "RestaurantApp\\Migrations\\20241228065337_AddRoleToUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T06:53:38.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T05:40:52.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddUserWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\AddUserWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\AddUserWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\AddUserWindow.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\AddUserWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T06:00:25.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\Order.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\Order.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\Order.cs",
+              "RelativeToolTip": "RestaurantApp\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T06:36:02.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\UserService.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\UserService.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\UserService.cs",
+              "RelativeToolTip": "RestaurantApp\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T06:01:36.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\OrderWindow.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\OrderWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\OrderWindow.xaml",
+              "RelativeToolTip": "RestaurantApp\\OrderWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-28T05:42:02.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RestaurantApp.csproj",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\RestaurantApp.csproj",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantApp.csproj",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\RestaurantApp.csproj",
+              "RelativeToolTip": "RestaurantApp\\RestaurantApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-12-28T06:17:33.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T05:31:54.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\OrderWindow.xaml.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\OrderWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\OrderWindow.xaml.cs",
+              "RelativeToolTip": "RestaurantApp\\OrderWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T05:42:27.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RestaurantContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\RestaurantContext.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\RestaurantContext.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\RestaurantContext.cs",
+              "RelativeToolTip": "RestaurantApp\\RestaurantContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T05:36:01.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\PasswordHelper.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\PasswordHelper.cs",
+              "RelativeToolTip": "RestaurantApp\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T05:56:54.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\User.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\User.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\User.cs",
+              "RelativeToolTip": "RestaurantApp\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T06:35:38.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\MainWindow.xaml",
+              "RelativeToolTip": "RestaurantApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-28T05:31:54.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "RestaurantApp\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\AssemblyInfo.cs",
+              "RelativeToolTip": "RestaurantApp\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-28T06:22:49.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\LoginWindow.xaml",
+              "RelativeToolTip": "RestaurantApp\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-28T05:40:15.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\App.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\App.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\App.xaml",
+              "RelativeToolTip": "RestaurantApp\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-28T05:45:31.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AddUserWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\AddUserWindow.xaml",
+              "RelativeDocumentMoniker": "RestaurantApp\\AddUserWindow.xaml",
+              "ToolTip": "C:\\Users\\\u041C\u0430\u0440\u0441\\source\\repos\\RestaurantApp\\RestaurantApp\\AddUserWindow.xaml",
+              "RelativeToolTip": "RestaurantApp\\AddUserWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-12-28T05:59:57.802Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

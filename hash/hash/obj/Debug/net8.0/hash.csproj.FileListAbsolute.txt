@@ -1,0 +1,14 @@
+C:\Users\Марс\source\repos\hash\hash\bin\Debug\net8.0\hash.exe
+C:\Users\Марс\source\repos\hash\hash\bin\Debug\net8.0\hash.deps.json
+C:\Users\Марс\source\repos\hash\hash\bin\Debug\net8.0\hash.runtimeconfig.json
+C:\Users\Марс\source\repos\hash\hash\bin\Debug\net8.0\hash.dll
+C:\Users\Марс\source\repos\hash\hash\bin\Debug\net8.0\hash.pdb
+C:\Users\Марс\source\repos\hash\hash\obj\Debug\net8.0\hash.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\hash\hash\obj\Debug\net8.0\hash.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\hash\hash\obj\Debug\net8.0\hash.AssemblyInfo.cs
+C:\Users\Марс\source\repos\hash\hash\obj\Debug\net8.0\hash.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\hash\hash\obj\Debug\net8.0\hash.dll
+C:\Users\Марс\source\repos\hash\hash\obj\Debug\net8.0\refint\hash.dll
+C:\Users\Марс\source\repos\hash\hash\obj\Debug\net8.0\hash.pdb
+C:\Users\Марс\source\repos\hash\hash\obj\Debug\net8.0\hash.genruntimeconfig.cache
+C:\Users\Марс\source\repos\hash\hash\obj\Debug\net8.0\ref\hash.dll

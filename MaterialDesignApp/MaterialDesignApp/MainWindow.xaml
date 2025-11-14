@@ -1,0 +1,58 @@
+﻿<Window x:Class="MaterialDesignApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        Title="Material Design App" Height="600" Width="1000">
+    <materialDesign:DrawerHost>
+        <!-- Боковая панель навигации -->
+        <materialDesign:DrawerHost.LeftDrawerContent>
+            <StackPanel>
+                <TextBlock Text="Меню" FontSize="24" FontWeight="Bold" Margin="16" />
+                <ListBox>
+                    <ListBoxItem Content="Главная" />
+                    <ListBoxItem Content="Профиль" />
+                    <ListBoxItem Content="Настройки" />
+                </ListBox>
+            </StackPanel>
+        </materialDesign:DrawerHost.LeftDrawerContent>
+
+        <!-- Основной контент -->
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <!-- Верхняя панель -->
+            <StackPanel Orientation="Horizontal" Background="Purple"  VerticalAlignment="Top">
+                <Button Content="Меню"   />
+                <TextBlock Text="Material Design App" Foreground="White" FontSize="18" FontWeight="Medium" Margin="16,0,0,0" />
+            </StackPanel>
+
+            <!-- Контент с вкладками -->
+            <TabControl Grid.Row="1">
+                <TabItem Header="Главная">
+                    <StackPanel Margin="16">
+                        <TextBlock Text="Добро пожаловать!" FontSize="32" FontWeight="Bold" Margin="0,0,0,16" />
+                        <TextBlock Text="Это не мой основной проект! ." FontSize="16" />
+                        <Button Content="Начать" Margin="0,16,0,0" />
+                    </StackPanel>
+                </TabItem>
+                <TabItem Header="Профиль">
+                    <StackPanel Margin="16">
+                        <TextBlock Text="Информация о профиле" FontSize="24" FontWeight="Bold" Margin="0,0,0,16" />
+                        <TextBox materialDesign:HintAssist.Hint="Имя пользователя" Margin="0,0,0,16" />
+                        <Button Content="Сохранить"  />
+                    </StackPanel>
+                </TabItem>
+                <TabItem Header="Настройки">
+                    <StackPanel Margin="16">
+                        <TextBlock Text="Настройки приложения" FontSize="24" FontWeight="Bold" Margin="0,0,0,16" />
+                        <ToggleButton Content="Тёмная тема" />
+                        <Slider Minimum="0" Maximum="100" Value="50" Margin="0,16,0,0" />
+                    </StackPanel>
+                </TabItem>
+            </TabControl>
+        </Grid>
+    </materialDesign:DrawerHost>
+</Window>

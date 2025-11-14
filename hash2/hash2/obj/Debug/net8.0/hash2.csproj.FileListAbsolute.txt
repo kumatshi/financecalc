@@ -1,0 +1,14 @@
+C:\Users\Марс\source\repos\hash2\hash2\obj\Debug\net8.0\hash2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\hash2\hash2\obj\Debug\net8.0\hash2.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\hash2\hash2\obj\Debug\net8.0\hash2.AssemblyInfo.cs
+C:\Users\Марс\source\repos\hash2\hash2\obj\Debug\net8.0\hash2.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\hash2\hash2\bin\Debug\net8.0\hash2.exe
+C:\Users\Марс\source\repos\hash2\hash2\bin\Debug\net8.0\hash2.deps.json
+C:\Users\Марс\source\repos\hash2\hash2\bin\Debug\net8.0\hash2.runtimeconfig.json
+C:\Users\Марс\source\repos\hash2\hash2\bin\Debug\net8.0\hash2.dll
+C:\Users\Марс\source\repos\hash2\hash2\bin\Debug\net8.0\hash2.pdb
+C:\Users\Марс\source\repos\hash2\hash2\obj\Debug\net8.0\hash2.dll
+C:\Users\Марс\source\repos\hash2\hash2\obj\Debug\net8.0\refint\hash2.dll
+C:\Users\Марс\source\repos\hash2\hash2\obj\Debug\net8.0\hash2.pdb
+C:\Users\Марс\source\repos\hash2\hash2\obj\Debug\net8.0\hash2.genruntimeconfig.cache
+C:\Users\Марс\source\repos\hash2\hash2\obj\Debug\net8.0\ref\hash2.dll

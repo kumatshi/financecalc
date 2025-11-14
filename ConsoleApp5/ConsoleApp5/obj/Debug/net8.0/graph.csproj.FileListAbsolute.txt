@@ -1,0 +1,14 @@
+C:\Users\Марс\source\repos\ConsoleApp5\ConsoleApp5\bin\Debug\net8.0\graph.exe
+C:\Users\Марс\source\repos\ConsoleApp5\ConsoleApp5\bin\Debug\net8.0\graph.deps.json
+C:\Users\Марс\source\repos\ConsoleApp5\ConsoleApp5\bin\Debug\net8.0\graph.runtimeconfig.json
+C:\Users\Марс\source\repos\ConsoleApp5\ConsoleApp5\bin\Debug\net8.0\graph.dll
+C:\Users\Марс\source\repos\ConsoleApp5\ConsoleApp5\bin\Debug\net8.0\graph.pdb
+C:\Users\Марс\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net8.0\graph.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марс\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net8.0\graph.AssemblyInfoInputs.cache
+C:\Users\Марс\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net8.0\graph.AssemblyInfo.cs
+C:\Users\Марс\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net8.0\graph.csproj.CoreCompileInputs.cache
+C:\Users\Марс\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net8.0\graph.dll
+C:\Users\Марс\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net8.0\refint\graph.dll
+C:\Users\Марс\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net8.0\graph.pdb
+C:\Users\Марс\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net8.0\graph.genruntimeconfig.cache
+C:\Users\Марс\source\repos\ConsoleApp5\ConsoleApp5\obj\Debug\net8.0\ref\graph.dll

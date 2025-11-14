@@ -1,0 +1,9 @@
+﻿<Application x:Class="Strbeton_wpf_v0._1._2.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:Strbeton_wpf_v0._1._2"
+             StartupUri="AuthWindow.xaml">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>

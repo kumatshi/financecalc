@@ -1,0 +1,61 @@
+﻿<Application x:Class="Gazprom.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="LoginWindow.xaml">
+    <Application.Resources>
+       
+        <Color x:Key="WhiteColor">#FFFFFF</Color>
+        <Color x:Key="RichBlack">#00171F</Color>
+        <Color x:Key="PrussianBlue">#003459</Color>
+        <Color x:Key="NonPhotoBlue">#ADEBFF</Color>
+        <Color x:Key="LightGray">#EAEAEA</Color>
+
+        
+        <SolidColorBrush x:Key="PrimaryBackgroundBrush" Color="{StaticResource RichBlack}" />
+        <SolidColorBrush x:Key="PrimaryTextBrush" Color="{StaticResource WhiteColor}" />
+        <SolidColorBrush x:Key="AccentBrush" Color="{StaticResource NonPhotoBlue}" />
+        <SolidColorBrush x:Key="SecondaryBrush" Color="{StaticResource PrussianBlue}" />
+        <SolidColorBrush x:Key="LightBackgroundBrush" Color="{StaticResource LightGray}" />
+
+        
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource AccentBrush}" />
+            <Setter Property="Foreground" Value="black" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="Padding" Value="10,5" />
+            <Setter Property="Margin" Value="5" />
+            <Setter Property="BorderBrush" Value="{StaticResource SecondaryBrush}" />
+            <Setter Property="BorderThickness" Value="2" />
+            <Setter Property="FontSize" Value="14" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="5">
+                            <ContentPresenter HorizontalAlignment="Center"
+                                              VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        
+        <Style TargetType="TabItem">
+            <Setter Property="Background" Value="#00171F" />
+            <Setter Property="Foreground" Value="{StaticResource SecondaryBrush}" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="Padding" Value="10,5" />
+            <Setter Property="Margin" Value="2" />
+        </Style>
+
+        
+        <Style TargetType="TextBlock">
+            <Setter Property="Foreground" Value="Blue"></Setter>
+            <Setter Property="FontSize" Value="14" />
+        </Style>
+    </Application.Resources>
+</Application>
